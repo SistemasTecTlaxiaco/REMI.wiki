@@ -1,1 +1,0 @@
-ILUSTRACIÓN 1.
