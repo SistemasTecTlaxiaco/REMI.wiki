@@ -1,0 +1,1 @@
+En ingeniería de software y el desarrollo de sistemas, un requerimiento o requisito es un aspecto que corresponde a una necesidad documentada sobre el contenido, forma o funcionalidad de un sistema, proyecto, producto o servicio. 
