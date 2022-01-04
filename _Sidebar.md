@@ -1,4 +1,4 @@
-* # [Home](https://github.com/SistemasTecTlaxiaco/REMI/wiki)
+* ### [Home](https://github.com/SistemasTecTlaxiaco/REMI/wiki)
 ****
 * ### [Portada](https://github.com/SistemasTecTlaxiaco/REMI/wiki/Portada)
 * ### [Indice](https://github.com/SistemasTecTlaxiaco/REMI/wiki/%C3%8Dndice)
