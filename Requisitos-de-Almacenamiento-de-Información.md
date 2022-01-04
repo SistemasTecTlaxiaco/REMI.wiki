@@ -1,0 +1,1 @@
+![Requisitos Información](https://github.com/SistemasTecTlaxiaco/REMI/blob/main/RI.png)
