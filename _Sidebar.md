@@ -6,3 +6,4 @@
 * ### [Participantes en el Proyecto](https://github.com/SistemasTecTlaxiaco/REMI/wiki/PARTICIPANTES-EN-EL-PROYECTO)
 * ### [Objetivos del Sistema](https://github.com/SistemasTecTlaxiaco/REMI/wiki/OBJETIVOS-DEL-SISTEMA)
 * ### [Matriz de Rastreabilidad Objetivos/Requisitos](https://github.com/SistemasTecTlaxiaco/REMI/wiki/MATRIZ-DE-RASTREABILIDAD-OBJETIVOS-REQUISITOS)
+* ### [Catálogo de Requisitos del Sistema](https://github.com/SistemasTecTlaxiaco/REMI/wiki/Cat%C3%A1logo-de-Requisitos-del-Sistema)
