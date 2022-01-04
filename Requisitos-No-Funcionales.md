@@ -1,0 +1,1 @@
+![No Funcionales](https://github.com/SistemasTecTlaxiaco/REMI/blob/main/RNF.png)
