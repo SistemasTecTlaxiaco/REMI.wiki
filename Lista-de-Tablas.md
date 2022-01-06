@@ -1,13 +1,8 @@
 # Lista de tablas.
 
-TABLA 1
+TABLA 1. Definición del actor Administrador.
 
-TABLA 2
+TABLA 2. Definición del actor Usuario.
 
-TABLA 3
+TABLA 3. Matriz de Rastreabilidad.
 
-TABLA 4
-
-TABLA 5
-
-TABLA 6
