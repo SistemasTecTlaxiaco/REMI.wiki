@@ -1,1 +1,1 @@
-![Funcionales](https://github.com/SistemasTecTlaxiaco/REMI/blob/main/RF.png)
+![Funcionales](https://github.com/SistemasTecTlaxiaco/REMI/blob/main/Imagenes/RF.png)
