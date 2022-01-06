@@ -1,5 +1,5 @@
 ACTORES
-_ADMINISTRADOR DEL SISTEMA_
+
 
 ![image](https://github.com/SistemasTecTlaxiaco/REMI/blob/main/Imagenes/ADMINISTRADOR.png)
 
