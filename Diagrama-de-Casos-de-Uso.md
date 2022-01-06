@@ -1,1 +1,1 @@
-![Diagrama](https://github.com/SistemasTecTlaxiaco/REMI/blob/main/DIAGRAMA%20DE%20CASO%20DE%20USO.png)
+![Diagrama](https://github.com/SistemasTecTlaxiaco/REMI/blob/main/Imagenes/DIAGRAMA%20DE%20CASO%20DE%20USO.png)
