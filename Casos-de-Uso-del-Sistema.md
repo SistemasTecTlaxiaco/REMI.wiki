@@ -1,1 +1,1 @@
-_Casos sistema_
+![Casos de Uso](https://github.com/SistemasTecTlaxiaco/REMI/blob/main/CASOS%20DE%20USO.png)
