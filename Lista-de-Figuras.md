@@ -10,6 +10,10 @@ ILUSTRACIÓN 4. Lista de Requisitos Funcionales.
 
 ILUSTRACIÓN 5. Diagrama de Casos de Uso.
 
-ILUSTRACIÓN 6. 
+ILUSTRACIÓN 6. Representación del Administrador.
 
-ILUSTRACIÓN 7.
+ILUSTRACIÓN 7. Representación del Usuario.
+
+ILUSTRACIÓN 8. Representación de Casos de Uso del Sistema.
+
+ILUSTRACIÓN 9. Lista de Requisitos No Funcionales.
