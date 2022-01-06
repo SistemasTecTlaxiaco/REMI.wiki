@@ -10,5 +10,8 @@
 * ### [Catálogo de Requisitos del Sistema](https://github.com/SistemasTecTlaxiaco/REMI/wiki/Cat%C3%A1logo-de-Requisitos-del-Sistema)
 > * ### [Requisitos de Almacenamiento de Información](https://github.com/SistemasTecTlaxiaco/REMI/wiki/Requisitos-de-Almacenamiento-de-Informaci%C3%B3n)
 > * ### [Requisitos Funcionales](https://github.com/SistemasTecTlaxiaco/REMI/wiki/Requisitos-Funcionales)
+> > * ### [Diagrama de Casos de Uso](https://github.com/SistemasTecTlaxiaco/REMI/wiki/Diagrama-de-Casos-de-Uso)
+> > * ### [Definición de Actores](https://github.com/SistemasTecTlaxiaco/REMI/wiki/Definici%C3%B3n-de-Actores)
+> > * ### [Casos de Uso del Sistema](https://github.com/SistemasTecTlaxiaco/REMI/wiki/Casos-de-Uso-del-Sistema)
 > * ### [Requisitos No Funcionales](https://github.com/SistemasTecTlaxiaco/REMI/wiki/Requisitos-No-Funcionales)
 * ### [Matriz de Rastreabilidad Objetivos/Requisitos](https://github.com/SistemasTecTlaxiaco/REMI/wiki/Matriz-de-Rastreabilidad-de-Objetivos)
