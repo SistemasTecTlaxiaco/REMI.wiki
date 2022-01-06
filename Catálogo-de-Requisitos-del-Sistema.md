@@ -1,1 +1,1 @@
-![Catálogo](https://github.com/SistemasTecTlaxiaco/REMI/blob/main/CATALOGO.png)
+![Catálogo](https://github.com/SistemasTecTlaxiaco/REMI/blob/main/Imagenes/CATALOGO.png)
