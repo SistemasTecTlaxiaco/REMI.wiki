@@ -22,7 +22,7 @@ _Tabla 3. Tercer objetivo._
 
 _Tabla 4. Cuarto objetivo._
 
-![OBJ-GRAL](https://github.com/SistemasTecTlaxiaco/REMI/blob/main/Imagenes/OBJ-GRAL.png)
+![OBJ_GRAL](https://github.com/SistemasTecTlaxiaco/REMI/blob/main/Imagenes/OBJ_GRAL.png)
 
 _Tabla 5. Objetivo general._
 
