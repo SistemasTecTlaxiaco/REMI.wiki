@@ -2,7 +2,7 @@
 ****
 * ### [Portada](https://github.com/SistemasTecTlaxiaco/REMI/wiki/Portada)
 * ### [Indice](https://github.com/SistemasTecTlaxiaco/REMI/wiki/%C3%8Dndice)
-* ### [Lista de Figuras](https://github.com/SistemasTecTlaxiaco/REMI/wiki/Lista-de-Figuras)
+* ### [Lista de Ilustraciones](https://github.com/SistemasTecTlaxiaco/REMI/wiki/Lista-de-Ilustraciones)
 * ### [Lista de Tablas](https://github.com/SistemasTecTlaxiaco/REMI/wiki/Lista-de-Tablas)
 * ### [Introducción](https://github.com/SistemasTecTlaxiaco/REMI/wiki/Introducci%C3%B3n)
 * ### [Participantes en el Proyecto](https://github.com/SistemasTecTlaxiaco/REMI/wiki/Participantes-en-el-Proyecto)
