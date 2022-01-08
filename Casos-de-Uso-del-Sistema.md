@@ -1,4 +1,4 @@
-![Casos de Uso](https://github.com/SistemasTecTlaxiaco/REMI/blob/main/Imagenes/CASOS%20DE%20USO.png)
+![Casos de Uso](https://github.com/SistemasTecTlaxiaco/REMI/blob/main/Imagenes/Casos%20de%20uso.png)
 
 _Ilustración ?. Representación de Casos de Uso del Sistema._
 
