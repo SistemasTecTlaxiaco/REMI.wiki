@@ -5,8 +5,7 @@ _Ilustración 3. Lista de Requisitos de Almacenamiento de Información._
 
 
 ![image](https://github.com/SistemasTecTlaxiaco/REMI/blob/main/Imagenes/RINF_01.png)
-
-_Ilustración 4. Información del usuario_
+      _Ilustración 4. Información del usuario_
 
 ![image](https://github.com/SistemasTecTlaxiaco/REMI/blob/main/Imagenes/RI_TB1.jpg)
 
