@@ -1,4 +1,4 @@
-# Lista de figuras.
+# Lista de ilustraciones.
 
 Ilustración 1. Lista de objetivos.
 
