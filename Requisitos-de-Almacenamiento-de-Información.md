@@ -26,7 +26,7 @@ _Ilustración 6. Información del servicio_
 
 ![image](https://github.com/SistemasTecTlaxiaco/REMI/blob/main/Imagenes/RI_TB3.jpg)
 
-_Tabla 8. Información del servicio_
+_Tabla 8. Información descriptiva del servicio_
 
 ![image](https://github.com/SistemasTecTlaxiaco/REMI/blob/main/Imagenes/RINFO_04.png)
 
