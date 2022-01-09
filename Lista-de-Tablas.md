@@ -18,9 +18,33 @@ Tabla 8. Información descriptiva del servicio.
 
 Tabla 9. Información descriptiva del pago de cada servicio.
 
-TABLA 1. Definición del actor Administrador.
+Tabla 10. Requisito funcional 01.
 
-TABLA 2. Definición del actor Usuario.
+Tabla 11. Requisito funcional 02.
 
-Tabla 23. Matriz de Rastreabilidad.
+Tabla 12. Requisito funcional 03.
+
+Tabla 13. Requisito funcional 04.
+
+Tabla 14. Requisito funcional 05.
+
+Tabla 15. Requisito funcional 06.
+
+Tabla 16. Caso de uso 01.
+
+Tabla 17. Caso de uso 02.
+
+Tabla 18. Caso de uso 03.
+
+Tabla 19. Caso de uso 04.
+
+Tabla 20. Caso de uso 05.
+
+Tabla 21. Caso de uso 06.
+
+Tabla 22. Definición del actor Administrador.
+
+TABLA 23. Definición del actor Usuario.
+
+Tabla 24. Matriz de Rastreabilidad.
 
