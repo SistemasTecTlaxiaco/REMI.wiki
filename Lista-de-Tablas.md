@@ -1,5 +1,3 @@
-# Lista de tablas.
-
 Tabla 1. Primer objetivo.
 
 Tabla 2. Segundo objetivo. 
