@@ -44,7 +44,7 @@ Tabla 21. Caso de uso 06.
 
 Tabla 22. Definición del actor Administrador.
 
-TABLA 23. Definición del actor Usuario.
+Tabla 23. Definición del actor Usuario.
 
 Tabla 24. Matriz de Rastreabilidad.
 
